@@ -45,7 +45,7 @@ Camera trajectories for the two runs, Sim(3)-aligned to the ground truth for vis
 
 **MonoGS++ final rendering** (includes the later clarity-densification and planar-regularization mapping modules):
 
-![MonoGS++plus rendering](rendering_monogspplus.gif)
+![MonoGS++plus rendering](rendering_monogs_levelup.gif)
 
 ## Additional reference result
 
